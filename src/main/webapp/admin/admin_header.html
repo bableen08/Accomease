@@ -1,0 +1,107 @@
+<style>
+.ae-admin-nav{
+	background:var(--teal-900) !important;
+	padding:10px 25px;
+	box-shadow:0 4px 15px rgba(0,0,0,0.18);
+}
+.ae-admin-nav .navbar-brand{
+	color:#fff !important;
+	font-family:var(--font-display);
+	font-weight:700;
+	font-size:1.4rem;
+	display:flex;
+	align-items:center;
+	gap:8px;
+}
+.ae-admin-nav .navbar-brand .dot{
+	width:8px; height:8px; border-radius:50%;
+	background:var(--amber-500);
+	display:inline-block;
+}
+.ae-admin-nav .badge-admin{
+	font-family:var(--font-mono);
+	font-size:0.62rem;
+	color:var(--amber-500);
+	border:1px solid rgba(232,169,74,0.4);
+	padding:2px 8px;
+	border-radius:20px;
+	margin-left:6px;
+	letter-spacing:0.06em;
+}
+.ae-admin-nav .nav-link{
+	color:#CFE0DD !important;
+	font-size:0.93rem;
+	font-weight:500;
+	margin:0 3px;
+	padding:8px 15px !important;
+	border-radius:25px;
+	transition:0.2s;
+}
+.ae-admin-nav .nav-link:hover, .ae-admin-nav .nav-link.active{
+	background:rgba(255,255,255,0.10);
+	color:#fff !important;
+}
+.ae-admin-nav .logout-link{
+	color:#E7B3AC !important;
+}
+.ae-admin-nav .logout-link:hover{
+	background:rgba(179,66,58,0.25) !important;
+	color:#fff !important;
+}
+</style>
+
+<nav class="navbar navbar-expand-lg ae-admin-nav">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="/AC/admin/admin_home.jsp">
+      <span class="dot"></span> AccomEase <span class="badge-admin">ADMIN</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link" href="/AC/admin/admin_home.jsp">
+            <i class="fa-solid fa-house"></i> Home
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="/AC/admin/all_contacts.jsp">
+            <i class="fa-solid fa-address-book"></i> Contacts
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="/AC/admin/all_feedbacks.jsp">
+            <i class="fa-solid fa-comment-dots"></i> Feedbacks
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="/AC/admin/all_owners.jsp">
+            <i class="fa-solid fa-house-chimney"></i> Owners
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="/AC/admin/all_users.jsp">
+            <i class="fa-regular fa-user"></i> Users
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link logout-link" href="/AC/AdminLogout">
+            <i class="fa-solid fa-right-from-bracket"></i> Logout
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>

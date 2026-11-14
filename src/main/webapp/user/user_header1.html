@@ -1,0 +1,101 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<style>
+.ae-topbar{
+	background:var(--teal-900) !important;
+	box-shadow:0 2px 10px rgba(0,0,0,0.15);
+	padding:10px 20px;
+}
+.ae-topbar .navbar-brand{
+	color:#fff !important;
+	font-family:var(--font-display);
+	font-weight:700;
+	font-size:1.3rem;
+	display:flex;
+	align-items:center;
+	gap:8px;
+}
+.ae-topbar .navbar-brand .dot{
+	width:8px; height:8px; border-radius:50%;
+	background:var(--amber-500);
+	display:inline-block;
+}
+.ae-sidebar{
+	background:var(--teal-900) !important;
+	width:280px;
+}
+.ae-sidebar .offcanvas-header{
+	border-bottom:1px solid rgba(255,255,255,0.12);
+	padding:20px;
+}
+.ae-sidebar .offcanvas-title{
+	font-family:var(--font-body);
+	font-weight:600;
+	color:#fff;
+}
+.ae-sidebar .nav-link{
+	color:#CFE0DD !important;
+	font-size:0.95rem;
+	padding:12px 16px !important;
+	border-radius:10px;
+	margin-bottom:4px;
+	display:flex;
+	align-items:center;
+	gap:10px;
+	transition:0.15s;
+}
+.ae-sidebar .nav-link:hover, .ae-sidebar .nav-link.active{
+	background:rgba(255,255,255,0.10);
+	color:#fff !important;
+}
+.ae-sidebar .nav-link.logout-link{
+	color:#E7B3AC !important;
+	margin-top:14px;
+	border-top:1px solid rgba(255,255,255,0.12);
+	padding-top:16px !important;
+	border-radius:0;
+}
+.ae-sidebar .nav-link.logout-link:hover{
+	background:rgba(179,66,58,0.2);
+}
+</style>
+
+<nav class="navbar navbar-dark ae-topbar">
+	<div class="container-fluid">
+		<button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+			data-bs-target="#sidebarMenu" aria-controls="sidebarMenu">
+			<span class="navbar-toggler-icon"></span>
+		</button>
+		<a class="navbar-brand mx-auto" href="/AC/user/user_home.jsp">
+			<span class="dot"></span> AccomEase
+		</a>
+	</div>
+</nav>
+
+<div class="offcanvas offcanvas-start ae-sidebar" tabindex="-1" id="sidebarMenu" aria-labelledby="sidebarMenuLabel">
+	<div class="offcanvas-header">
+		<h5 class="offcanvas-title" id="sidebarMenuLabel"><i class="fas fa-user"></i> Welcome, User!</h5>
+		<button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+	</div>
+
+	<div class="offcanvas-body">
+		<ul class="navbar-nav">
+			<li class="nav-item">
+				<a class="nav-link" href="/AC/user/user_home.jsp"><i class="bi bi-house-door"></i> Home</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link" href="/AC/user/user_search.jsp"><i class="bi bi-search"></i> Search Accommodation</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link" href="/AC/user/user_feedback.jsp"><i class="fas fa-comments"></i> Feedback</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link" href="/AC/user/user_edit_profile.jsp"><i class="fas fa-user-edit"></i> Edit Profile</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link logout-link" href="/AC/UserLogout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+			</li>
+		</ul>
+	</div>
+</div>
